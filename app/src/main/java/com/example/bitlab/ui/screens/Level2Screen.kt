@@ -49,7 +49,7 @@ fun Level2Screen(controller: Level2Controller) {
                     fontSize = Dimens.FontSize.Body
                 )
                 Spacer(Modifier.weight(1f))
-                MiniChip(Strings.ShiftMinus, onClick = { controller.changeShift(-1) })
+                MiniChip("-", onClick = { controller.changeShift(-1) })
                 Spacer(Modifier.width(Dimens.Spacing.P10))
                 Text(
                     controller.shift.toString(),
@@ -59,7 +59,7 @@ fun Level2Screen(controller: Level2Controller) {
                     fontWeight = FontWeight.Bold
                 )
                 Spacer(Modifier.width(Dimens.Spacing.P10))
-                MiniChip(Strings.ShiftPlus, onClick = { controller.changeShift(1) })
+                MiniChip("+", onClick = { controller.changeShift(1) })
             }
 
             Spacer(Modifier.height(Dimens.Panel.HeaderSpacing))

@@ -79,8 +79,6 @@ object Strings {
     const val ShiftArithRight = "арифм."
     const val ShiftLogicRight = "логич."
     const val ShiftExplanation = ">> сохраняет знак, >>> заполняет нулями"
-    const val ShiftMinus = "−"
-    const val ShiftPlus = "+"
     const val InputTitle = "ВВОД ЧИСЛА"
     val Presets = listOf("13", "0xFF", "0b1010", "-1", "4294967295")
 
